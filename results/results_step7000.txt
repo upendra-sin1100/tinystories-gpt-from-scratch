@@ -1,0 +1,87 @@
+=== prompt: Once upon a time | temp: 0.3 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = Once upon a time
+Overriding: temperature = 0.3
+Once upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day, Lily's mom gave her a big, heavy box. Lily was so excited to see what was inside.
+Lily tried to lift the heavy box, but it was too heavy for her. She asked her mom for help. Her mom said, "Let's try together." They both tried to lift the heavy box, but it was still too heavy
+---------------
+
+=== prompt: Once upon a time | temp: 0.6 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = Once upon a time
+Overriding: temperature = 0.6
+Once upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day, she was playing with her teddy bear when she accidentally dropped it. The teddy bear fell and broke into many pieces. Lily was sad and didn't know what to do.
+She went to her mom and said, "Mommy, my teddy bear is broken. Can you fix him?" Her mom said, "I'm sorry, Lily. We
+---------------
+
+=== prompt: Once upon a time | temp: 0.9 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = Once upon a time
+Overriding: temperature = 0.9
+Once upon a time, there was a little girl named Sue. Sue loved to play with her soft ball. One day, she found her mom's jewelry box. In the box, there was a long, angry dog. The dog did not like Sue. The dog jumped on her, and Sue cried.
+Sue's mom heard the noise and came to see what was wrong. Sue told her mom about the angry dog. Her mom hugged her and said, "Don't worry, we
+---------------
+
+=== prompt: One day, a little girl named Mia | temp: 0.3 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = One day, a little girl named Mia
+Overriding: temperature = 0.3
+One day, a little girl named Mia found a big book. The book had many pages. Mia wanted to read the book. She sat down and started to read.
+Mia's friend, Tom, came to play. Tom saw the book too. He said, "I want to read the book too!" Mia said, "No, I want to read it first!" They both wanted the book.
+Mia and Tom did not know what to do. They were both sad. Then, Mia had an idea
+---------------
+
+=== prompt: One day, a little girl named Mia | temp: 0.6 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = One day, a little girl named Mia
+Overriding: temperature = 0.6
+One day, a little girl named Mia found a big book. The book had many pages. Mia liked the book a lot. She wanted to read it. Mia sat on a chair and started to read the book.
+As Mia read, she felt uncomfortable. Her head was too high. She wanted to go home. She tried to jump, but she could not reach the pages. Mia was sad.
+Then, Mia had an idea. She took the book and put it on the top of the book.
+---------------
+
+=== prompt: One day, a little girl named Mia | temp: 0.9 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = One day, a little girl named Mia
+Overriding: temperature = 0.9
+One day, a little girl named Mia found a cord in her room. The cord could open a big box. Mia wanted to see what was inside the box. She pulled on the cord and it was empty. Mia was confused.
+Mia called her mom, "Mom, come see what I found!" Her mom came and opened the box. Mia was happy and excited. She found a small box inside the box. Mia and her mom took the box to the park.
+At the park, Mia and her mom opened
+---------------
+
+=== prompt: The dog and the cat | temp: 0.3 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = The dog and the cat
+Overriding: temperature = 0.3
+The dog and the cat were playing in the park. The dog was very fast and the cat was very fast. They were having lots of fun.
+Suddenly, the dog saw a big ball. The dog wanted to play with the ball. But the dog did not want to share. The dog was sad.
+Then, the dog had an idea. The dog said, "Let's play together!" The dog was happy. They played with the ball and had lots of fun. Once upon a
+---------------
+
+=== prompt: The dog and the cat | temp: 0.6 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = The dog and the cat
+Overriding: temperature = 0.6
+The dog and the cat were playing in the park. The dog was very fast and the cat was the fastest. They were having lots of fun.
+Suddenly, the dog felt a run in his nose. He stopped and said, "I need to sneeze!" The cat said, "Me too!" The dog sneezed very hard. The cat felt sorry.
+The dog said, "I'm sorry, cat. I can help you." The dog smiled and said, "That's okay
+---------------
+
+=== prompt: The dog and the cat | temp: 0.9 ===
+Overriding: checkpoint = out/ckpt_step7000.pt
+Overriding: device = cpu
+Overriding: start = The dog and the cat
+Overriding: temperature = 0.9
+The dog and the cat were playing in the park. The dog wanted to kick a ball, but the cat said no. They could not decide what to do. They did not know what to do.
+Then, a wise old owl came by. The dog told the cat and the cat about their problem. The cat woke up from her nap and thought about it. She had an idea!
+The dog and the cat took turns kicking the ball. The dog was happy, and the cat was happy too
+---------------
+

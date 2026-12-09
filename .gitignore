@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pt
+*.bin
+data/*.bin
+*.model
+data/

@@ -1,0 +1,7 @@
+python train.py --vocab_source=custom --vocab_size=4096 --dim=512 --n_layers=8 --n_heads=8 --n_kv_heads=8 --max_seq_len=256 --batch_size=16 --gradient_accumulation_steps=8 --max_iters=20000 --eval_interval=1000 --compile=False
+
+dataset = TinyStories
+tokenizer = custom 4096-vocab sentencepiece
+hardware = RTX 4050 Laptop GPU (6 GB)
+throughput = ~630 ms/iter
+duration = about 3.5 hours

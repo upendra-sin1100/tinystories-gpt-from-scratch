@@ -1,0 +1,84 @@
+=== prompt: Once upon a time | temp: 0.3 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = Once upon a time
+Overriding: temperature = 0.3
+Once upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day, Lily's mom gave her a big box. Lily was so excited to see what was inside. She opened the box and found a new toy. It was a little car that could zoom around the room.
+Lily's mom told her to be careful with the car because it was very special. Lily promised to be careful and played with her new toy
+---------------
+
+=== prompt: Once upon a time | temp: 0.6 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = Once upon a time
+Overriding: temperature = 0.6
+Once upon a time, there was a little girl named Lily. She loved to play with her toys and her favorite toy was a teddy bear. One day, she accidentally dropped her teddy bear and it broke. She was very sad and didn't know what to do.
+Her mom saw her crying and asked her what happened. Lily told her about her broken teddy bear. Her mom said, "Don't worry, we can fix it. Let's go to the toy store and see if they
+---------------
+
+=== prompt: Once upon a time | temp: 0.9 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = Once upon a time
+Overriding: temperature = 0.9
+Once upon a time, there was a big, hairy bear who loved to sleep. One day, he woke up from a long, long nap and went for a walk in the forest. As he was walking, he saw a lime on the ground and decided to eat it. But when he took a bite, he made a silly face and said, "Ew, this is not a good lime."
+Suddenly, a little rabbit appeared and said, "That's not a lime, that's
+---------------
+
+=== prompt: One day, a little girl named Mia | temp: 0.3 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = One day, a little girl named Mia
+Overriding: temperature = 0.3
+One day, a little girl named Mia went for a walk. She saw a big, open field. Mia was very happy. She wanted to play in the field.
+Mia saw a small, sad dog. The dog was sad too. Mia asked the dog, "Why are you sad?" The dog said, "I lost my toy." Mia wanted to help the dog find his toy.
+They looked and looked. Then, they saw a big tree. The toy was in the tree! Mia and the dog were
+---------------
+
+=== prompt: One day, a little girl named Mia | temp: 0.6 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = One day, a little girl named Mia
+Overriding: temperature = 0.6
+One day, a little girl named Mia found a big book. The book had many pages. Mia liked the book a lot. She wanted to read it. But the book was too big for her. Mia was sad.
+Mia had an idea. She would shrink the book. She got a big spoon and put it under the book. Now, the book was small. Mia was happy. She could read the book now.
+Mia read the book every day. She read it over and over again. She
+---------------
+
+=== prompt: One day, a little girl named Mia | temp: 0.9 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = One day, a little girl named Mia
+Overriding: temperature = 0.9
+One day, a little girl named Mia found a cord in her room. She did not know what it was for, so she decided to examine it. She looked at it and saw that it was very long. Mia said, "I will use this cord to make something pretty!"
+Mia got her toys and started to put them all together. But then, something unexpected happened. The cord started to move! Mia was very surprised. The cord was not just a cord, it was a big, friendly snake named Sam.
+---------------
+
+=== prompt: The dog and the cat | temp: 0.3 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = The dog and the cat
+Overriding: temperature = 0.3
+The dog and the cat were best friends. They liked to play together in the park. One day, the dog said to the cat, "Let's go and find something fun!" The cat agreed, so they went to the park.
+When they got there, they saw a big, red ball. The dog and the cat both wanted to play with the ball. They started to fight over the ball. They were both very angry.
+Then, a little girl came to the park. She saw
+---------------
+
+=== prompt: The dog and the cat | temp: 0.6 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = The dog and the cat
+Overriding: temperature = 0.6
+The dog and the cat were best friends. They did everything together. One day, they decided to go on an adventure. They grabbed their backpack and hopped on a big jet. When they arrived at the airport, they had to wait in a long line. They were so excited to get out of the jet. 
+When the jet finally arrived, they were so happy to be inside. They watched the clouds and the sun and the clouds. It was so peaceful. They both felt so happy and relaxed
+---------------
+
+=== prompt: The dog and the cat | temp: 0.9 ===
+Overriding: checkpoint = out/ckpt.pt
+Overriding: device = cpu
+Overriding: start = The dog and the cat
+Overriding: temperature = 0.9
+The dog and the cat were playing in the garden. The dog wanted to kick a ball, and the cat wanted to play too. But the cat said, "I am too little and I can't do it." The dog was sad and said, "But maybe I can try."
+The dog kicked the ball very hard, but the cat was happy and said, "You are running so fast and that is why you can't kick the ball. That doesn't have imagination." The dog felt
+---------------
+
