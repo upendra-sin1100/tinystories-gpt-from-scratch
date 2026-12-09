@@ -48,10 +48,14 @@ python sample.py --checkpoint=tinystories_27m.pt --device=cpu \
   --start="Once upon a time" --temperature=0.7 --top_k=40 --max_new_tokens=100
 ```
 
-To compare any checkpoint on a fixed set of prompts, run [compare.sh](compare.sh):
+To compare checkpoints on a fixed set of prompts, run [compare.sh](compare.sh). It takes a checkpoint path and an output file, and generates 9 samples (3 prompts at temperatures 0.3, 0.6 and 0.9):
 
 ```bash
-bash compare.sh <checkpoint.pt> <output_file.txt>
+# checkpoint at iteration 7,000
+bash compare.sh out/ckpt_step7000.pt results_step7000.txt
+
+# final checkpoint (iteration 20,000)
+bash compare.sh out/ckpt.pt results_final.txt
 ```
 
 It expects a `llama2.c` checkout next to this repository.
