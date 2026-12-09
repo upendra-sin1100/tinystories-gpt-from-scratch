@@ -66,7 +66,7 @@ This is a small base model that continues story text. It is not a chatbot and do
 
 ## Weights
 
-Weights and tokenizer: _Hugging Face link to be added_
+Weights and tokenizer: https://huggingface.co/UpendraTomar/tinystories-27m
 
 ## Credits
 
