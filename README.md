@@ -8,6 +8,8 @@ A 27M-parameter, Llama-style language model trained from scratch on [TinyStories
 - Tokenizer: custom 4096-token SentencePiece (BPE) tokenizer
 - Architecture: 8 layers, dim 512, 8 heads, context length 256 (about 27M parameters)
 - Training: 20,000 iterations, 32,768 tokens per iteration
+- Data: about 4.97 million stories, 978M tokens (958M training, 19.7M validation)
+- Tokens processed: 655,360,000, about 0.68 passes over the training data and about 24 tokens per parameter
 - Final loss: train 1.1294, validation 1.1226
 - Hardware: RTX 4050 Laptop GPU (6 GB), about 630 ms per iteration, about 3.5 hours
 - Setup: trained remotely on a friend's laptop over Tailscale and SSH, then run for inference on CPU
