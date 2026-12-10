@@ -60,6 +60,10 @@ bash compare.sh out/ckpt.pt results_final.txt
 
 It expects a `llama2.c` checkout next to this repository.
 
+## Live demo
+
+Try the model in your browser: https://huggingface.co/spaces/UpendraTomar/tinystories-demo
+
 ## Limitations
 
 This is a small base model that continues story text. It is not a chatbot and does not follow instructions. It loses track of characters and plot in longer stories and sometimes writes sentences that are fluent but illogical. Validation loss is measured per token with a 4,096-token vocabulary, so it is not comparable to models that use the 32,000-token Llama tokenizer.
