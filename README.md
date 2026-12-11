@@ -60,7 +60,7 @@ bash compare.sh out/ckpt_step7000.pt results_step7000.txt
 bash compare.sh out/ckpt.pt results_final.txt
 ```
 
-It expects a `llama2.c` checkout next to this repository.
+It looks for llama2.c in ~/llama2.c by default (set LLAMA2C to point somewhere else), and you should activate your Python environment first.
 
 ## Live demo
 
